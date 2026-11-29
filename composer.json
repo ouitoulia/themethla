@@ -18,7 +18,7 @@
   "minimum-stability": "dev",
   "prefer-stable": true,
   "require": {
-    "drupal/core-recommended": "^10.5 || ^11",
+    "drupal/core-recommended": "^11",
     "drupal/auto_entitylabel": "^3.4",
     "drupal/address": "^2",
     "drupal/conditional_fields": "^4.0@alpha",
@@ -34,8 +34,8 @@
     "drupal/spamspan": "^3.2",
     "drupal/term_reference_tree": "^2.0",
     "drupal/toc_js": "^3.6",
-    "ouitoulia/bibliotheke": "^2",
-    "ouitoulia/lexika": "^3",
-    "ouitoulia/prosopon": "^4"
+    "ouitoulia/bibliotheke": "^3",
+    "ouitoulia/lexika": "^4",
+    "ouitoulia/prosopon": "^5"
   }
 }
