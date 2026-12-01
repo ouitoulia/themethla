@@ -25,7 +25,7 @@
     "drupal/duration_field": "^2.2",
     "drupal/field_group": "^4",
     "drupal/focal_point": "^2.1",
-    "drupal/geofield": "^1.67",
+    "drupal/geofield": "^10.3",
     "drupal/imce": "^3.1",
     "drupal/leaflet": "^10.4",
     "drupal/office_hours": "^1.29",
