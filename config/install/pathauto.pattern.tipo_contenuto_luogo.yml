@@ -11,11 +11,11 @@ selection_criteria:
   29f1d0ac-b50e-466a-98d0-44c9cca7e798:
     id: 'entity_bundle:node'
     negate: false
-    uuid: 29f1d0ac-b50e-466a-98d0-44c9cca7e798
     context_mapping:
       node: node
     bundles:
       luogo: luogo
+    uuid: 29f1d0ac-b50e-466a-98d0-44c9cca7e798
 selection_logic: and
 weight: -5
 relationships: {  }

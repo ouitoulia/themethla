@@ -5,7 +5,7 @@ dependencies:
     - field.storage.node.body
     - node.type.documento
   module:
-    - text
+    - text_with_summary
 id: node.documento.body
 field_name: body
 entity_type: node

@@ -5,7 +5,7 @@ dependencies:
     - field.storage.node.body
     - node.type.partner
   module:
-    - text
+    - text_with_summary
 id: node.partner.body
 field_name: body
 entity_type: node

@@ -18,7 +18,7 @@ dependencies:
     - media_library
     - path
     - telephone
-    - text
+    - text_with_summary
 id: node.partner.default
 targetEntityType: node
 bundle: partner
@@ -53,6 +53,7 @@ content:
     weight: 8
     region: content
     settings:
+      geometry_validation: false
       map:
         leaflet_map: 'OSM Mapnik'
         height: 400
@@ -94,6 +95,8 @@ content:
         control: false
         options: '{"position":"topleft","pseudoFullscreen":false}'
       path: '{"color":"#3388ff","opacity":"1.0","stroke":true,"weight":3,"fill":"depends","fillColor":"*","fillOpacity":"0.2","radius":"6"}'
+      feature_properties:
+        values: ''
       locate:
         control: true
         options: '{"position":"topright","setView":"untilPanOrZoom","returnToPrevBounds":true,"keepCurrentZoomLevel":true,"strings":{"title":"Locate my position"}}'
@@ -101,17 +104,14 @@ content:
       geocoder:
         control: false
         settings:
+          popup: false
           position: topright
           input_size: 20
           providers: {  }
           min_terms: 4
           delay: 800
           zoom: 16
-          popup: false
           options: ''
-      geometry_validation: 0
-      feature_properties:
-        values: ''
     third_party_settings: {  }
   field_copertina:
     type: media_library_widget

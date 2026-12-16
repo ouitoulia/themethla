@@ -91,13 +91,13 @@ content:
     label: inline
     settings:
       spamspan_at: ' (poi scrivi la chiocciola) '
-      spamspan_use_graphic: '1'
-      spamspan_dot_enable: '1'
+      spamspan_use_graphic: true
+      spamspan_dot_enable: true
       spamspan_dot: ' (qua ci va un punto) '
+      spamspan_use_form: false
       spamspan_form_pattern: '<a href="%url?goto=%email">%displaytext</a>'
       spamspan_form_default_url: contact
       spamspan_form_default_displaytext: 'contact form'
-      spamspan_use_form: 0
     third_party_settings: {  }
     weight: 12
     region: content

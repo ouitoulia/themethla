@@ -45,6 +45,11 @@ content:
     third_party_settings: {  }
     weight: 0
     region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
   field_finanziamenti:
     type: entity_reference_label
     label: above
@@ -52,11 +57,6 @@ content:
       link: true
     third_party_settings: {  }
     weight: 2
-    region: content
-  links:
-    settings: {  }
-    third_party_settings: {  }
-    weight: 1
     region: content
 hidden:
   body: true

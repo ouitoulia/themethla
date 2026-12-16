@@ -5,7 +5,7 @@ dependencies:
     - field.storage.node.body
     - node.type.scheda_didattica
   module:
-    - text
+    - text_with_summary
 id: node.scheda_didattica.body
 field_name: body
 entity_type: node

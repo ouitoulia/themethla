@@ -11,11 +11,11 @@ selection_criteria:
   b8c16c76-6dfb-4bf2-9bdd-4bd5f0b99fb1:
     id: 'entity_bundle:node'
     negate: false
-    uuid: b8c16c76-6dfb-4bf2-9bdd-4bd5f0b99fb1
     context_mapping:
       node: node
     bundles:
       percorso_di_studio: percorso_di_studio
+    uuid: b8c16c76-6dfb-4bf2-9bdd-4bd5f0b99fb1
 selection_logic: and
 weight: -5
 relationships: {  }

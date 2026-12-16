@@ -11,11 +11,11 @@ selection_criteria:
   a49c2c40-87bd-40e1-a9cf-886391157962:
     id: 'entity_bundle:node'
     negate: false
-    uuid: a49c2c40-87bd-40e1-a9cf-886391157962
     context_mapping:
       node: node
     bundles:
       evento: evento
+    uuid: a49c2c40-87bd-40e1-a9cf-886391157962
 selection_logic: and
 weight: -5
 relationships: {  }

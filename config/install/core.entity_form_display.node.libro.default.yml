@@ -15,7 +15,7 @@ dependencies:
     - file
     - media_library
     - path
-    - text
+    - text_with_summary
 id: node.libro.default
 targetEntityType: node
 bundle: libro

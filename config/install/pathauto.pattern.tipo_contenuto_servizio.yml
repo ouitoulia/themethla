@@ -11,11 +11,11 @@ selection_criteria:
   2e126853-4be8-483e-aece-3e76d6217a36:
     id: 'entity_bundle:node'
     negate: false
-    uuid: 2e126853-4be8-483e-aece-3e76d6217a36
     context_mapping:
       node: node
     bundles:
       servizio: servizio
+    uuid: 2e126853-4be8-483e-aece-3e76d6217a36
 selection_logic: and
 weight: -5
 relationships: {  }

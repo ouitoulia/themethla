@@ -5,7 +5,7 @@ dependencies:
     - field.storage.node.body
     - node.type.struttura_organizzativa
   module:
-    - text
+    - text_with_summary
 id: node.struttura_organizzativa.body
 field_name: body
 entity_type: node

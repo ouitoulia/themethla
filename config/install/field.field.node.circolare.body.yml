@@ -5,7 +5,7 @@ dependencies:
     - field.storage.node.body
     - node.type.circolare
   module:
-    - text
+    - text_with_summary
 id: node.circolare.body
 field_name: body
 entity_type: node

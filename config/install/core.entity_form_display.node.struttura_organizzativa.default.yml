@@ -24,7 +24,7 @@ dependencies:
     - paragraphs
     - path
     - telephone
-    - text
+    - text_with_summary
 third_party_settings:
   field_group:
     group_struttura_organizzativa:

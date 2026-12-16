@@ -5,7 +5,7 @@ dependencies:
     - field.storage.node.body
     - node.type.finanziamento
   module:
-    - text
+    - text_with_summary
 id: node.finanziamento.body
 field_name: body
 entity_type: node

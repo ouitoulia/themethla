@@ -162,6 +162,7 @@ content:
         minZoom: 1
         maxZoom: 18
         zoomFiner: 0
+      weight: null
       icon:
         iconType: marker
         iconUrl: ''
@@ -188,8 +189,8 @@ content:
       leaflet_markercluster:
         control: false
         options: '{"spiderfyOnMaxZoom":true,"showCoverageOnHover":true,"removeOutsideVisibleBounds": false}'
-        excluded: ''
         include_path: false
+        excluded: false
       fullscreen:
         control: false
         options: '{"position":"topleft","pseudoFullscreen":false}'
@@ -199,6 +200,7 @@ content:
       geocoder:
         control: false
         settings:
+          popup: false
           autocomplete:
             placeholder: 'Search Address'
             title: 'Search an Address on the Map'
@@ -208,11 +210,9 @@ content:
           min_terms: 4
           delay: 800
           zoom: 16
-          popup: false
           options: ''
       map_lazy_load:
         lazy_load: true
-      weight: null
     third_party_settings: {  }
     weight: 9
     region: content
@@ -247,13 +247,13 @@ content:
     label: above
     settings:
       spamspan_at: ' [una chiocciola] '
+      spamspan_use_graphic: false
+      spamspan_dot_enable: false
       spamspan_dot: ' [un punto] '
-      spamspan_use_graphic: 0
-      spamspan_dot_enable: 0
+      spamspan_use_form: false
       spamspan_form_pattern: '<a href="%url?goto=%email">%displaytext</a>'
       spamspan_form_default_url: contact
       spamspan_form_default_displaytext: 'contact form'
-      spamspan_use_form: 0
     third_party_settings: {  }
     weight: 11
     region: content
@@ -340,13 +340,13 @@ content:
     label: above
     settings:
       spamspan_at: ' [una chiocciola] '
+      spamspan_use_graphic: false
+      spamspan_dot_enable: false
       spamspan_dot: ' [un punto] '
-      spamspan_use_graphic: 0
-      spamspan_dot_enable: 0
+      spamspan_use_form: false
       spamspan_form_pattern: '<a href="%url?goto=%email">%displaytext</a>'
       spamspan_form_default_url: contact
       spamspan_form_default_displaytext: 'contact form'
-      spamspan_use_form: 0
     third_party_settings: {  }
     weight: 12
     region: content
