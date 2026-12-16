@@ -56,7 +56,7 @@ dependencies:
   - bootstrap_italia:bootstrap_italia_views_carousel
   - bootstrap_italia_text_editor2:bootstrap_italia_text_editor2
 
-# Information added by GitHub Action packaging script on 2026-12-01
-version: '6.0.1'
+# Information added by GitHub Action packaging script on 2026-12-16
+version: '6.1.0'
 project: 'Themethla'
-datestamp: 1796102889
+datestamp: 1797417013
